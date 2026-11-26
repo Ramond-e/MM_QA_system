@@ -1,0 +1,10 @@
+# Install PyTorch separately so the CUDA or CPU wheel can be selected. See README.
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.9
+python-multipart>=0.0.9
+openai>=1.51
+numpy>=2.1
+Pillow>=10.4
+opencv-python>=4.10
+transformers>=4.46

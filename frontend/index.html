@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>类脑选择性注意 · Hopfield 学习-遗忘多模态问答系统</title>
+<link rel="stylesheet" href="/static/styles.css?v=6" />
+<script src="/static/echarts.min.js?v=3"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo-dot"></span>
+    <div>
+      <h1>类脑选择性注意 · Hopfield 联想记忆</h1>
+      <p>学习–遗忘多模态问答系统</p>
+    </div>
+  </div>
+  <div class="clock-box">
+    <div class="clock-label">虚拟时钟（天）</div>
+    <div class="clock-val" id="clockNow">0.0</div>
+    <div class="clock-ctrl">
+      <input type="number" id="dt" value="1" min="0.1" step="0.1" />
+      <button id="btnAdvance" class="btn btn-ghost">快进</button>
+      <button id="btnRefresh" class="btn btn-ghost">清空</button>
+      <span id="health" class="health">检测中</span>
+    </div>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="panel col-left">
+    <h2 class="panel-title">输入与意图</h2>
+    <textarea id="textInput" rows="4" placeholder="输入要教的知识或问题，例如：这张图里的红色物体能吃吗"></textarea>
+    <div class="intent-row">
+      <span class="tag" id="intentTag">—</span>
+      <span class="conf" id="intentConf"></span>
+    </div>
+    <div class="force-row" role="group" aria-label="意图模式">
+      <button type="button" class="mini on" data-force="auto" title="按感知器自动判断">自动</button>
+      <button type="button" class="mini" data-force="teach" title="之后都写入知识库，直到改回自动">强制教学</button>
+      <button type="button" class="mini" data-force="query" title="之后都按提问检索，直到改回自动">强制提问</button>
+    </div>
+    <p class="force-hint" id="forceHint">当前按感知器自动判断。</p>
+    <label class="upload">
+      <input type="file" id="imgInput" accept="image/*" hidden />
+      <span>选择图片（可选）</span>
+    </label>
+    <div class="img-preview" id="imgPreview">
+      <img id="imgPreviewPic" alt="待发送的图片" />
+      <button type="button" id="btnClearImage" class="img-clear">去掉图片</button>
+    </div>
+    <button id="btnSeed" class="btn btn-ghost seed-btn">灌入演示知识</button>
+    <button id="btnSend" class="btn btn-primary">发送</button>
+  </section>
+
+  <section class="panel col-mid">
+    <div class="tabs">
+      <button class="tab active" data-tab="visual">视觉聚焦</button>
+      <button class="tab" data-tab="retrieval">联想检索</button>
+      <button class="tab" data-tab="energy">能量收敛</button>
+      <button class="tab" data-tab="memory">记忆生命周期</button>
+    </div>
+
+    <div class="tab-pane active" id="tab-visual">
+      <div class="visual-wrap">
+        <canvas id="visualCanvas"></canvas>
+      </div>
+      <div class="legend" id="visualLegend"></div>
+    </div>
+
+    <div class="tab-pane" id="tab-retrieval">
+      <div id="chartActivation" class="chart"></div>
+    </div>
+
+    <div class="tab-pane" id="tab-energy">
+      <div id="chartEnergy" class="chart"></div>
+    </div>
+
+    <div class="tab-pane" id="tab-memory">
+      <div id="chartMemory" class="chart tall"></div>
+      <div class="mem-list" id="memList"></div>
+    </div>
+  </section>
+
+  <section class="panel col-right">
+    <h2 class="panel-title">对话与证据</h2>
+    <div class="chat" id="chat"></div>
+  </section>
+</main>
+
+<footer class="pipeline-bar" id="pipelineBar">
+  <span class="stage" data-s="intent" data-label="意图感知器">意图感知器</span>
+  <span class="arrow">→</span>
+  <span class="stage" data-s="attention" data-label="视觉注意">视觉注意</span>
+  <span class="arrow">→</span>
+  <span class="stage" data-s="encode" data-label="图文编码">图文编码</span>
+  <span class="arrow">→</span>
+  <span class="stage" data-s="hopfield" data-label="Hopfield收敛">Hopfield收敛</span>
+  <span class="arrow">→</span>
+  <span class="stage" data-s="select" data-label="证据选择">证据选择</span>
+  <span class="arrow">→</span>
+  <span class="stage" data-s="generate" data-label="本地生成">本地生成</span>
+</footer>
+
+<script src="/static/app.js?v=12"></script>
+</body>
+</html>

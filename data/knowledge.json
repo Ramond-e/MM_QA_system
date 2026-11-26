@@ -1,0 +1,195 @@
+[
+  {
+    "id": 0,
+    "text": "大细胞系统负责颜色和精细的空间细节。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": -14.0
+  },
+  {
+    "id": 1,
+    "text": "海马体位于大脑额叶，只负责短期记忆。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": -14.0
+  },
+  {
+    "id": 2,
+    "text": "神经元只由胞体和轴突两部分组成。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": -14.0
+  },
+  {
+    "id": 3,
+    "text": "艾宾浩斯遗忘曲线表明记忆保持量随时间均匀下降。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": -14.0
+  },
+  {
+    "id": 4,
+    "text": "长时程增强是神经元疲劳之后出现的暂时抑制。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": -14.0
+  },
+  {
+    "id": 5,
+    "text": "这是一只兔子，名字叫小白",
+    "image_path": "1795662816539591300.png",
+    "has_image": true,
+    "source": "用户教学",
+    "t_create": -2.0
+  },
+  {
+    "id": 6,
+    "text": "感受野DOG模型的图形表示图",
+    "image_path": "1795662816839513400.png",
+    "has_image": true,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 7,
+    "text": "这是一只兔子，改名叫小灰",
+    "image_path": "1795662817026813100.png",
+    "has_image": true,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 8,
+    "text": "这是二维Walsh变换的基元函数图",
+    "image_path": "1795662817297629500.png",
+    "has_image": true,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 9,
+    "text": "这是几种学习算法对比表",
+    "image_path": "1795662817478940400.png",
+    "has_image": true,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 10,
+    "text": "这是复古火车",
+    "image_path": "1795662817666864400.png",
+    "has_image": true,
+    "source": "用户教学",
+    "t_create": 0.0,
+    "t_rehearse": 0.0
+  },
+  {
+    "id": 11,
+    "text": "这是苹果，是红色可食用的",
+    "image_path": "1795662817968141300.png",
+    "has_image": true,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 12,
+    "text": "这是越南的火车",
+    "image_path": "1795662818190855200.png",
+    "has_image": true,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 13,
+    "text": "DOG模型用中心高斯减去周边高斯，描述中心兴奋、周边抑制的感受野。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 14,
+    "text": "Walsh函数只取正一和负一，二维Walsh变换把图像分解到这组正交方波基上。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 15,
+    "text": "中央凹是视网膜上空间分辨率最高的区域。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 16,
+    "text": "大细胞系统已更正为对运动和亮度反差敏感，并不处理颜色。补充：颜色和空间细节改由小细胞系统负责。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 17,
+    "text": "感知器、赫布学习和反向传播是三种常见学习算法，权值更新规则各不相同。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 18,
+    "text": "海马体的位置已更正为颞叶内侧，不是额叶。补充：它负责情景记忆的形成与巩固，并把短期记忆转化为长期记忆。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 19,
+    "text": "现代Hopfield网络通过能量下降收敛到记忆吸引子。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 20,
+    "text": "神经元的结构已更正为胞体、树突和轴突三部分，不是只有两部分。补充：树突接收信号，轴突把信号传出去。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 21,
+    "text": "艾宾浩斯遗忘曲线已更正为指数衰减，不是均匀下降。补充：刚学完忘得最快，之后变慢，间隔复习能减缓遗忘。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 22,
+    "text": "长时程增强简称LTP，已更正为突触传递长期变强，不是疲劳后的抑制。补充：同时兴奋的神经元之间连接会增强，这就是赫布定律。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": 0.0
+  },
+  {
+    "id": 23,
+    "text": "陈述性记忆是可以用语言提取的显性记忆。",
+    "image_path": null,
+    "has_image": false,
+    "source": "用户教学",
+    "t_create": 0.0
+  }
+]
